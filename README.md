@@ -1,56 +1,139 @@
-# Welcome to your Expo app 👋
+# 🔐 Expo Authentication App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern authentication application built with **Expo**, **React Native**, and **Expo Router**. This project demonstrates a complete authentication flow with clean UI screens and file-based routing.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- 🔑 Login Screen
+- 📝 Signup Screen
+- 🔒 Forgot Password Screen
+- 🎨 Clean and Modern Interface
+- ⚡ TypeScript Support
+- 📂 File-Based Routing Structure
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## 📸 Screenshots (Inside Screenshots folder)
 
-   ```bash
-   npx expo start
-   ```
+### Login Screen
 
-In the output, you'll find options to open the app in a
+### Signup Screen
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Forgot Password Screen
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 🚀 Getting Started
 
-When you're ready, run:
+### Prerequisites
 
-```bash
-npm run reset-project
+Make sure you have the following installed:
+
+- Node.js
+- npm or yarn
+- Expo CLI
+- Android Studio (Android Emulator)
+- Xcode (iOS Simulator - macOS only)
+
+---
+
+## 📥 Clone the Repository
+
+```
+git clone https://github.com/lumesh2911-1/Auth_screen_project_expo.git
+
+cd Auth_screen_project_expo
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-### Other setup steps
+## 📦 Install Dependencies
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+Using npm:
 
-## Learn more
+```
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Using yarn:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```
+yarn install
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## ▶️ Run the Project
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Start the development server:
+
+```
+npx expo start
+```
+
+Then choose one of the following:
+
+- Press `a` to open Android Emulator
+- Press `i` to open iOS Simulator
+- Scan the QR code using Expo Go
+
+---
+
+## 📁 Project Structure
+
+```
+app/
+├── (auth)/
+│   ├── login.tsx
+│   ├── signup.tsx
+│   └── forgot-password.tsx
+│
+├── _layout.tsx
+
+assets/
+├── images/
+├── fonts/
+
+
+```
+
+---
+
+## 🔄 Authentication Flow
+
+1. User opens the application.
+2. Login Screen.
+3. Sign In Screen.
+4. Forgot Password Screen.
+
+---
+
+## 🛠️ Technologies Used
+
+- Expo
+- React Native
+- Expo Router
+- TypeScript
+
+---
+
+## 👨‍💻 Author
+
+### Lumesh Kumar Sahu
+
+Software Engineer
+
+---
+
+## 🌐 Connect With Me
+
+- GitHub: [https://github.com/lumesh2911-1](https://github.com/lumesh2911-1)
+- LinkedIn: [https://www.linkedin.com/in/lumesh2911/](https://www.linkedin.com/in/lumesh2911/)
+- Medium: [https://medium.com/@lumesh2911](https://medium.com/@lumesh2911)
+- Portfolio: [https://lumesh.vercel.app/](https://lumesh.vercel.app/)
+
+---
+
+## 📄 License
+
+This project is open-source and available for learning and personal use.
